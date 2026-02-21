@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meta Nova Sight - Perceive The Future</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800;900&family=Rajdhani:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Particle Canvas Background -->
+    <canvas id="particle-canvas"></canvas>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#" class="nav-logo">
+                <img src="images/logo.jpg" alt="Meta Nova Sight">
+            </a>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link">Accueil</a></li>
+                <li><a href="#about" class="nav-link">À Propos</a></li>
+                <li><a href="#products" class="nav-link">Produits</a></li>
+                <li><a href="#features" class="nav-link">Fonctionnalités</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1 class="glitch" data-text="META NOVA SIGHT">META NOVA SIGHT</h1>
+                <p class="hero-subtitle">Perceive The Future</p>
+                <p class="hero-description">
+                    Découvrez la nouvelle génération de lunettes intelligentes connectées. 
+                    L'avenir de la vision est entre vos mains... ou plutôt, devant vos yeux.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#products" class="btn btn-primary">
+                        <span>Découvrir</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                    <a href="#contact" class="btn btn-secondary">
+                        <span>Nous Contacter</span>
+                        <i class="fas fa-envelope"></i>
+                    </a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="floating-card">
+                    <img src="images/nova-elite-pro.jpg" alt="Meta Nova Sight Elite Pro">
+                    <div class="card-glow"></div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="mouse">
+                <div class="wheel"></div>
+            </div>
+            <p>Scroll</p>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">À Propos</span>
+                <h2 class="section-title">L'Innovation au Service de Votre Vision</h2>
+            </div>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>
+                        <strong>Meta Nova Sight</strong> est une entreprise technologique innovante spécialisée 
+                        dans la création et la commercialisation de lunettes intelligentes connectées.
+                    </p>
+                    <p>
+                        Notre mission est de révolutionner la façon dont vous interagissez avec le monde numérique, 
+                        en intégrant l'intelligence artificielle, la réalité augmentée et les assistants vocaux 
+                        directement dans votre champ de vision.
+                    </p>
+                    <div class="stats">
+                        <div class="stat-item">
+                            <span class="stat-number" data-target="3">0</span>
+                            <span class="stat-label">Modèles</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number" data-target="99">0</span>
+                            <span class="stat-suffix">%</span>
+                            <span class="stat-label">Satisfaction</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number" data-target="24">0</span>
+                            <span class="stat-suffix">/7</span>
+                            <span class="stat-label">Support</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <div class="image-3d">
+                        <img src="images/logo.jpg" alt="Meta Nova Sight Logo">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section id="products" class="products">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Nos Produits</span>
+                <h2 class="section-title">Choisissez Votre Niveau d'Excellence</h2>
+            </div>
+            <div class="products-grid">
+                <!-- Nova Lite -->
+                <div class="product-card" data-tilt>
+                    <div class="product-badge entry">Entry</div>
+                    <div class="product-image">
+                        <img src="images/nova-lite.jpg" alt="Nova Lite">
+                    </div>
+                    <div class="product-info">
+                        <h3>Nova Lite</h3>
+                        <p class="product-tagline">Simplicité et Accessibilité</p>
+                        <ul class="product-features">
+                            <li><i class="fas fa-check"></i> Notifications smartphone</li>
+                            <li><i class="fas fa-check"></i> Assistant vocal simple</li>
+                            <li><i class="fas fa-check"></i> Traduction limitée</li>
+                            <li><i class="fas fa-check"></i> GPS visuel basique</li>
+                            <li><i class="fas fa-check"></i> Autonomie standard</li>
+                        </ul>
+                        <div class="product-price">
+                            <span class="price">1 999 DH</span>
+                        </div>
+                        <a href="#contact" class="btn btn-product">Commander</a>
+                    </div>
+                </div>
+
+                <!-- Nova Plus -->
+                <div class="product-card featured" data-tilt>
+                    <div class="product-badge popular">Populaire</div>
+                    <div class="product-image">
+                        <img src="images/nova-plus.jpg" alt="Nova Plus">
+                    </div>
+                    <div class="product-info">
+                        <h3>Nova Plus</h3>
+                        <p class="product-tagline">Polyvalence et Performance</p>
+                        <ul class="product-features">
+                            <li><i class="fas fa-check"></i> Toutes fonctions Lite</li>
+                            <li><i class="fas fa-check"></i> Traduction multi-langues</li>
+                            <li><i class="fas fa-check"></i> Navigation GPS temps réel</li>
+                            <li><i class="fas fa-check"></i> Caméra intégrée</li>
+                            <li><i class="fas fa-check"></i> Résistance à l'eau</li>
+                        </ul>
+                        <div class="product-price">
+                            <span class="price">3 899 DH</span>
+                        </div>
+                        <a href="#contact" class="btn btn-product">Commander</a>
+                    </div>
+                </div>
+
+                <!-- Nova Elite Pro -->
+                <div class="product-card premium" data-tilt>
+                    <div class="product-badge premium-badge">Premium</div>
+                    <div class="product-image">
+                        <img src="images/nova-elite-pro.jpg" alt="Nova Elite Pro">
+                    </div>
+                    <div class="product-info">
+                        <h3>Nova Elite Pro</h3>
+                        <p class="product-tagline">Innovation Maximale</p>
+                        <ul class="product-features">
+                            <li><i class="fas fa-check"></i> Toutes fonctions Plus</li>
+                            <li><i class="fas fa-check"></i> Réalité augmentée HD</li>
+                            <li><i class="fas fa-check"></i> Assistant IA personnalisé</li>
+                            <li><i class="fas fa-check"></i> Reconnaissance objets</li>
+                            <li><i class="fas fa-check"></i> Navigation 3D immersive</li>
+                        </ul>
+                        <div class="product-price">
+                            <span class="price">7 799 DH</span>
+                        </div>
+                        <a href="#contact" class="btn btn-product">Commander</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="features">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Fonctionnalités</span>
+                <h2 class="section-title">Une Technologie Révolutionnaire</h2>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-vr-cardboard"></i>
+                    </div>
+                    <h3>Réalité Augmentée</h3>
+                    <p>Affichez des informations directement dans votre champ de vision avec une clarté exceptionnelle.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-language"></i>
+                    </div>
+                    <h3>Traduction Instantanée</h3>
+                    <p>Communiquez sans barrières linguistiques grâce à la traduction en temps réel.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-map-marked-alt"></i>
+                    </div>
+                    <h3>Navigation GPS</h3>
+                    <p>Guidez-vous intuitivement avec des indications visuelles directement sur vos lunettes.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-microphone"></i>
+                    </div>
+                    <h3>Assistant Vocal IA</h3>
+                    <p>Contrôlez vos lunettes et accédez à l'information mains libres avec votre voix.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                    <h3>Connectivité Smartphone</h3>
+                    <p>Synchronisez parfaitement avec votre smartphone et toutes vos applications.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3>Sécurité Avancée</h3>
+                    <p>Protection renforcée de vos données personnelles avec cryptage de pointe.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Target Audience Section -->
+    <section class="audience">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Pour Qui ?</span>
+                <h2 class="section-title">Notre Cible</h2>
+            </div>
+            <div class="audience-grid">
+                <div class="audience-card">
+                    <div class="audience-icon">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <h3>Étudiants</h3>
+                    <p>Outils modernes facilitant l'apprentissage, la traduction et l'accès rapide aux informations.</p>
+                </div>
+                <div class="audience-card">
+                    <div class="audience-icon">
+                        <i class="fas fa-briefcase"></i>
+                    </div>
+                    <h3>Professionnels</h3>
+                    <p>Informations en temps réel, communication rapide et productivité améliorée en mobilité.</p>
+                </div>
+                <div class="audience-card">
+                    <div class="audience-icon">
+                        <i class="fas fa-rocket"></i>
+                    </div>
+                    <h3>Tech Lovers</h3>
+                    <p>Passionnés d'innovations numériques et d'objets connectés de nouvelle génération.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Contact</span>
+                <h2 class="section-title">Restons Connectés</h2>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Contactez-nous</h3>
+                    <p>Des questions ? Notre équipe est là pour vous aider à choisir le modèle parfait pour vos besoins.</p>
+                    
+                    <div class="contact-links">
+                        <a href="mailto:metanovasight@gmail.com" class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div class="contact-details">
+                                <span class="contact-label">Email</span>
+                                <span class="contact-value">metanovasight@gmail.com</span>
+                            </div>
+                        </a>
+                        
+                        <a href="tel:+212760294248" class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-phone"></i>
+                            </div>
+                            <div class="contact-details">
+                                <span class="contact-label">Téléphone</span>
+                                <span class="contact-value">+212 760 294 248</span>
+                            </div>
+                        </a>
+                        
+                        <a href="https://www.instagram.com/meta_nova_sight?igsh=NmNpdmNhNHZiN2hh" target="_blank" class="contact-item">
+                            <div class="contact-icon instagram">
+                                <i class="fab fa-instagram"></i>
+                            </div>
+                            <div class="contact-details">
+                                <span class="contact-label">Instagram</span>
+                                <span class="contact-value">@meta_nova_sight</span>
+                            </div>
+                        </a>
+                        
+                        <a href="https://www.tiktok.com/@metanovasight?_r=1&_t=ZS-945kV0TeME8" target="_blank" class="contact-item">
+                            <div class="contact-icon tiktok">
+                                <i class="fab fa-tiktok"></i>
+                            </div>
+                            <div class="contact-details">
+                                <span class="contact-label">TikTok</span>
+                                <span class="contact-value">@metanovasight</span>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="contact-form-wrapper">
+                    <form class="contact-form" id="contactForm">
+                        <h3>Envoyez-nous un message</h3>
+                        <div class="form-group">
+                            <input type="text" id="name" name="name" placeholder="Votre nom" required>
+                            <label for="name">Nom</label>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" name="email" placeholder="Votre email" required>
+                            <label for="email">Email</label>
+                        </div>
+                        <div class="form-group">
+                            <select id="product" name="product">
+                                <option value="">Produit intéressé</option>
+                                <option value="nova-lite">Nova Lite - 1 999 DH</option>
+                                <option value="nova-plus">Nova Plus - 3 899 DH</option>
+                                <option value="nova-elite">Nova Elite Pro - 7 799 DH</option>
+                            </select>
+                            <label for="product">Produit</label>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" name="message" placeholder="Votre message" rows="4" required></textarea>
+                            <label for="message">Message</label>
+                        </div>
+                        <button type="submit" class="btn btn-submit">
+                            <span>Envoyer</span>
+                            <i class="fas fa-paper-plane"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <img src="images/logo.jpg" alt="Meta Nova Sight">
+                    <p>Perceive The Future</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Liens Rapides</h4>
+                    <ul>
+                        <li><a href="#home">Accueil</a></li>
+                        <li><a href="#about">À Propos</a></li>
+                        <li><a href="#products">Produits</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-social">
+                    <h4>Suivez-nous</h4>
+                    <div class="social-links">
+                        <a href="https://www.instagram.com/meta_nova_sight?igsh=NmNpdmNhNHZiN2hh" target="_blank" class="social-link">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="https://www.tiktok.com/@metanovasight?_r=1&_t=ZS-945kV0TeME8" target="_blank" class="social-link">
+                            <i class="fab fa-tiktok"></i>
+                        </a>
+                        <a href="mailto:metanovasight@gmail.com" class="social-link">
+                            <i class="fas fa-envelope"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Meta Nova Sight. Tous droits réservés.</p>
+                <p>Réalisé par Larbi Sifer & Ikbal Lahrichi</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Toast Notification -->
+    <div id="toast" class="toast">
+        <div class="toast-content">
+            <i class="fas fa-check-circle"></i>
+            <span class="toast-message">Message envoyé avec succès!</span>
+        </div>
+    </div>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
